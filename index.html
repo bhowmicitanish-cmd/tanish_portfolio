@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090c0e">
+  <meta name="description" content="Tanish — a personal digital space for technology, creativity, training, and becoming.">
+  <meta property="og:title" content="Tanish — Building, learning, becoming.">
+  <meta property="og:description" content="A personal digital space by Tanish.">
+  <meta property="og:type" content="website">
+  <title>Tanish® — Building, learning, becoming.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="loader-mark">T<span>®</span></div>
+    <div class="loader-track"><i id="loaderBar"></i></div>
+    <div class="loader-meta"><span>LOADING PERSONAL SPACE</span><span id="loaderPercent">00%</span></div>
+  </div>
+  <div class="page-grain" aria-hidden="true"></div>
+  <div class="pointer-glow" id="pointerGlow" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header class="header" id="header">
+    <a href="#home" class="brand" aria-label="Tanish homepage"><span class="brand-symbol">T</span><span class="brand-name">TANISH<span>®</span></span></a>
+    <nav class="nav" id="nav" aria-label="Main navigation">
+      <a href="#about">ABOUT <i>01</i></a>
+      <a href="#work">WORK <i>02</i></a>
+      <a href="#now">NOW <i>03</i></a>
+      <a href="#gallery">GALLERY <i>04</i></a>
+      <a href="#contact">CONTACT <i>05</i></a>
+    </nav>
+    <div class="header-actions">
+      <span class="local-time"><span class="live-dot"></span><span id="headerTime">--:-- IST</span></span>
+      <button class="theme-button" id="themeToggle" aria-label="Switch color theme" title="Switch theme"><span class="theme-icon">◐</span></button>
+      <button class="menu-button" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-grid page-shell">
+        <div class="hero-copy">
+          <div class="eyebrow reveal"><span class="eyebrow-line"></span> INDEPENDENT CREATOR <span class="eyebrow-pill">WEST BENGAL, IN</span></div>
+          <p class="hero-pretitle reveal">A DIGITAL SPACE BY TANISH</p>
+          <h1 class="hero-title reveal">Building<span class="title-comma">,</span><br><em>learning</em><span class="title-comma">,</span><br>becoming<span class="title-period">.</span></h1>
+          <p class="hero-description reveal">A curious mind exploring <span>technology</span>, creativity, fitness, and everything in between. Always experimenting. Always in progress.</p>
+          <div class="hero-cta-row reveal">
+            <a class="magnetic-button" href="#work"><span>EXPLORE MY WORLD</span><b>↘</b></a>
+            <a class="quiet-link" href="#about">A LITTLE ABOUT ME <span>↗</span></a>
+          </div>
+          <div class="hero-foot reveal"><span class="mono-label">SCROLL TO DISCOVER</span><span class="scroll-cue"><i></i></span><span class="mono-label">01 — 05</span></div>
+        </div>
+        <div class="hero-stage reveal" id="heroStage">
+          <div class="stage-orbit orbit-a"></div><div class="stage-orbit orbit-b"></div>
+          <div class="stage-coordinate coordinate-top">22° 34' N&nbsp; / &nbsp;88° 22' E</div>
+          <div class="hero-photo-wrap" id="heroPhotoWrap">
+            <div class="photo-corner corner-tl"></div><div class="photo-corner corner-br"></div>
+            <img class="hero-photo" src="assets/images/portrait-dark-shirt.jpg" alt="Tanish in a dark shirt beside a window" fetchpriority="high">
+            <div class="photo-overlay"></div>
+            <div class="photo-caption"><span>FIG. 001</span><span>THE PERSON BEHIND THE PIXELS</span></div>
+          </div>
+          <div class="stage-sticker"><span>TN</span><small>IN<br>PROGRESS</small></div>
+          <div class="stage-vertical">CURIOUS BY DEFAULT · ALWAYS IN PROGRESS</div>
+          <div class="stage-coordinate coordinate-bottom">PERSONAL ARCHIVE / EST. 20—</div>
+          <div class="stage-crosshair">+</div>
+        </div>
+      </div>
+      <div class="hero-bottom page-shell"><span>TECHNOLOGY</span><span class="bottom-separator">✳</span><span>CREATIVITY</span><span class="bottom-separator">✳</span><span>DISCIPLINE</span><span class="bottom-separator">✳</span><span>CURIOSITY</span><span class="bottom-note">IN NO PARTICULAR ORDER.</span></div>
+    </section>
+
+    <div class="ticker" aria-label="Building, learning, becoming"><div class="ticker-track"><span>MAKE THINGS <b>✳</b> STAY CURIOUS <b>✳</b> KEEP SHOWING UP <b>✳</b> LEARN BY DOING <b>✳</b> MAKE THINGS <b>✳</b> STAY CURIOUS <b>✳</b> KEEP SHOWING UP <b>✳</b> LEARN BY DOING <b>✳</b></span><span aria-hidden="true">MAKE THINGS <b>✳</b> STAY CURIOUS <b>✳</b> KEEP SHOWING UP <b>✳</b> LEARN BY DOING <b>✳</b> MAKE THINGS <b>✳</b> STAY CURIOUS <b>✳</b> KEEP SHOWING UP <b>✳</b> LEARN BY DOING <b>✳</b></span></div></div>
+
+    <section class="manifesto section-pad page-shell" id="about">
+      <div class="section-kicker reveal"><span>01 / THE PERSON</span><span class="kicker-rule"></span><span>MORE THAN A BIO</span></div>
+      <div class="manifesto-layout">
+        <h2 class="manifesto-title reveal">Not here to<br>have it all <em>figured out.</em></h2>
+        <div class="manifesto-copy reveal"><span class="big-quote">“</span><p>I like understanding how things work — then figuring out how to make them <em>feel like mine.</em></p><p class="muted-copy">From customizing a Linux desktop to exploring AI, from creating videos to showing up at the gym, I'm drawn to the process. This site is a snapshot of what I'm learning, making, and becoming.</p><a class="underlined-link" href="#now">SEE WHAT I'M UP TO <span>↘</span></a></div>
+      </div>
+      <div class="interest-grid">
+        <article class="interest-card reveal"><span class="interest-number">01</span><div class="interest-icon icon-chip">⌘</div><h3>Technology</h3><p>Linux, AI, computers, code, and making digital tools feel personal.</p><span class="interest-foot">THE DIGITAL SIDE <b>↗</b></span></article>
+        <article class="interest-card reveal"><span class="interest-number">02</span><div class="interest-icon icon-spark">✳</div><h3>Creativity</h3><p>Content, design, experiments, and turning loose ideas into real things.</p><span class="interest-foot">THE MAKING SIDE <b>↗</b></span></article>
+        <article class="interest-card reveal"><span class="interest-number">03</span><div class="interest-icon icon-pulse">⌁</div><h3>Discipline</h3><p>Training, focus, routines, and the small wins that compound over time.</p><span class="interest-foot">THE GROWING SIDE <b>↗</b></span></article>
+        <article class="interest-card reveal"><span class="interest-number">04</span><div class="interest-icon icon-orbit">◎</div><h3>Curiosity</h3><p>Learning something new, following a rabbit hole, and asking better questions.</p><span class="interest-foot">THE WHY SIDE <b>↗</b></span></article>
+      </div>
+    </section>
+
+    <section class="work-section section-pad" id="work">
+      <div class="page-shell">
+        <div class="section-kicker reveal"><span>02 / THINGS I'M MAKING</span><span class="kicker-rule"></span><span>IDEAS IN MOTION</span></div>
+        <div class="section-heading reveal"><h2>A few things<br>on the <em>bench.</em></h2><p>Not a trophy shelf. More like a workbench — ideas, experiments, and projects that are taking shape.</p></div>
+        <div class="project-list">
+          <article class="project-row reveal" data-tilt>
+            <div class="project-number">01</div><div class="project-visual mimi-visual"><div class="mimi-ring ring-1"></div><div class="mimi-ring ring-2"></div><div class="mimi-core"><span>m</span></div><span class="visual-label">VOICE / INTELLIGENCE / AUTOMATION</span></div>
+            <div class="project-details"><div class="project-meta"><span>PERSONAL AI</span><span class="project-status"><i></i> EXPERIMENTING</span></div><h3>Mimi<span>™</span></h3><p>A personal AI assistant concept. Exploring voice, automation, and a more natural way to interact with a computer.</p><div class="project-tags"><span>PYTHON</span><span>AI</span><span>VOICE</span></div></div><a class="project-open" href="#contact" aria-label="Discuss Mimi">↗</a>
+          </article>
+          <article class="project-row reveal" data-tilt>
+            <div class="project-number">02</div><div class="project-visual unlocked-visual"><div class="unlocked-type">UNLOCKED<br><em>TAN</em><sup>®</sup></div><span class="visual-label">CREATE / LEARN / REPEAT</span><div class="unlocked-grid"></div></div>
+            <div class="project-details"><div class="project-meta"><span>CREATOR IDENTITY</span><span class="project-status"><i></i> ONGOING</span></div><h3>Unlocked Tan</h3><p>A place for sharing ideas, creative work, and the process of figuring things out in public.</p><div class="project-tags"><span>CONTENT</span><span>VIDEO</span><span>STORYTELLING</span></div></div><a class="project-open" href="#contact" aria-label="Discuss Unlocked Tan">↗</a>
+          </article>
+          <article class="project-row reveal" data-tilt>
+            <div class="project-number">03</div><div class="project-visual desktop-visual"><div class="mock-desktop"><div class="mock-top"><span></span><span></span><span></span><b>~/dotfiles</b></div><div class="mock-sidebar"><i></i><i></i><i></i><i></i></div><div class="mock-content"><span class="mock-line line-long"></span><span class="mock-line"></span><span class="mock-line line-short"></span><div class="mock-widget"><small>FOCUS MODE</small><b>deep work.</b><span>01:42:18</span></div></div></div><span class="visual-label">LINUX / WINDOWS / CUSTOM UI</span></div>
+            <div class="project-details"><div class="project-meta"><span>PERSONALIZATION</span><span class="project-status"><i></i> ALWAYS TWEAKING</span></div><h3>Desktop Lab</h3><p>Operating systems, themes, widgets, window managers, and building a workspace that feels like home.</p><div class="project-tags"><span>LINUX</span><span>UI</span><span>CUSTOMIZATION</span></div></div><a class="project-open" href="#contact" aria-label="Discuss Desktop Lab">↗</a>
+          </article>
+          <article class="project-row reveal" data-tilt>
+            <div class="project-number">04</div><div class="project-visual sidequest-visual"><span class="sidequest-mark">[ ? ]</span><div class="sidequest-orbit"></div><span class="visual-label">SMALL THINGS / BIG CURIOSITY</span></div>
+            <div class="project-details"><div class="project-meta"><span>LEARNING IN PUBLIC</span><span class="project-status"><i></i> OPEN-ENDED</span></div><h3>Side Quests</h3><p>Small coding projects, experiments, new tools, and rabbit holes worth exploring.</p><div class="project-tags"><span>CODE</span><span>LEARNING</span><span>PLAY</span></div></div><a class="project-open" href="#contact" aria-label="Discuss Side Quests">↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="now-section section-pad page-shell" id="now">
+      <div class="section-kicker reveal"><span>03 / RIGHT NOW</span><span class="kicker-rule"></span><span>A MOVING SNAPSHOT</span></div>
+      <div class="now-layout">
+        <div class="now-intro reveal"><p class="now-overline"><span class="live-dot"></span> THE CURRENT CHAPTER</p><h2>In the middle<br>of <em>becoming.</em></h2><p>This page changes as I do. A few things currently holding my attention — not a checklist, just a snapshot.</p><div class="now-date">LOCAL TIME <b id="nowTime">--:--</b><span>IST / UTC +05:30</span></div></div>
+        <div class="now-stack" id="nowStack">
+          <article class="now-item reveal"><span>01</span><div><small>EXPLORING</small><h3>Linux, frontend & AI</h3><p>Learning how digital things fit together, from the system underneath to the interface on top.</p></div><b>↗</b></article>
+          <article class="now-item reveal"><span>02</span><div><small>BUILDING</small><h3>Small, useful experiments</h3><p>Making ideas tangible — even when the first version is messy.</p></div><b>↗</b></article>
+          <article class="now-item reveal"><span>03</span><div><small>SHOWING UP</small><h3>Training & consistency</h3><p>Keeping fitness part of the routine and focusing on steady progress.</p></div><b>↗</b></article>
+          <article class="now-item reveal"><span>04</span><div><small>CREATING</small><h3>Unlocked Tan</h3><p>Finding a voice, collecting ideas, and making things worth sharing.</p></div><b>↗</b></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section section-pad" id="gallery">
+      <div class="page-shell">
+        <div class="section-kicker reveal"><span>04 / PERSONAL ARCHIVE</span><span class="kicker-rule"></span><span>REAL LIFE, NOT A RENDER</span></div>
+        <div class="section-heading reveal"><h2>Frames from<br><em>the journey.</em></h2><p>Some days under the gym lights. Some outside. A few moments worth keeping.</p></div>
+        <div class="gallery-controls reveal"><div class="filter-tabs" id="galleryFilters"><button class="filter-tab active" data-filter="all">ALL <sup>07</sup></button><button class="filter-tab" data-filter="fitness">FITNESS</button><button class="filter-tab" data-filter="portrait">PORTRAITS</button><button class="filter-tab" data-filter="life">LIFE</button></div><span class="gallery-instruction">SELECT A FRAME <b>↗</b></span></div>
+        <div class="gallery-grid" id="galleryGrid">
+          <button class="gallery-card gallery-card-tall reveal" data-category="fitness" data-image="assets/images/gym-pose.jpg" data-caption="Between sets / Gym days"><img src="assets/images/gym-pose.jpg" alt="Tanish at the gym in a light T-shirt" loading="lazy"><span class="gallery-shade"></span><span class="gallery-index">ARCHIVE / 001</span><span class="gallery-card-title">Between sets <b>↗</b></span></button>
+          <button class="gallery-card reveal" data-category="fitness" data-image="assets/images/gym-mirror.jpg" data-caption="Mirror check / Training"><img src="assets/images/gym-mirror.jpg" alt="Tanish's gym mirror photograph" loading="lazy"><span class="gallery-shade"></span><span class="gallery-index">ARCHIVE / 002</span><span class="gallery-card-title">Mirror check <b>↗</b></span></button>
+          <button class="gallery-card reveal" data-category="fitness" data-image="assets/images/gym-floor.jpg" data-caption="Another session / Gym"><img src="assets/images/gym-floor.jpg" alt="Tanish at the gym wearing headphones" loading="lazy"><span class="gallery-shade"></span><span class="gallery-index">ARCHIVE / 003</span><span class="gallery-card-title">Another session <b>↗</b></span></button>
+          <button class="gallery-card gallery-card-wide reveal" data-category="portrait" data-image="assets/images/portrait-dark-shirt.jpg" data-caption="A quiet moment / Portrait"><img src="assets/images/portrait-dark-shirt.jpg" alt="Tanish in a dark shirt beside a window" loading="lazy"><span class="gallery-shade"></span><span class="gallery-index">ARCHIVE / 004</span><span class="gallery-card-title">A quiet moment <b>↗</b></span></button>
+          <button class="gallery-card reveal" data-category="portrait" data-image="assets/images/portrait-outdoors.jpg" data-caption="A little sunshine / Portrait"><img src="assets/images/portrait-outdoors.jpg" alt="Tanish outdoors in a maroon shirt" loading="lazy"><span class="gallery-shade"></span><span class="gallery-index">ARCHIVE / 005</span><span class="gallery-card-title">A little sunshine <b>↗</b></span></button>
+          <button class="gallery-card reveal" data-category="life" data-image="assets/images/traditional-look.jpg" data-caption="A different day / Life"><img src="assets/images/traditional-look.jpg" alt="Tanish wearing a patterned traditional outfit" loading="lazy"><span class="gallery-shade"></span><span class="gallery-index">ARCHIVE / 006</span><span class="gallery-card-title">A different day <b>↗</b></span></button>
+          <button class="gallery-card reveal" data-category="life" data-image="assets/images/night-out.jpg" data-caption="After dark / Life"><img src="assets/images/night-out.jpg" alt="Tanish outdoors at night beside a motorcycle" loading="lazy"><span class="gallery-shade"></span><span class="gallery-index">ARCHIVE / 007</span><span class="gallery-card-title">After dark <b>↗</b></span></button>
+        </div>
+        <div class="gallery-footer reveal"><span>07 IMAGES / PERSONAL ARCHIVE</span><span>MORE MEMORIES AS THEY HAPPEN <b>✳</b></span></div>
+      </div>
+    </section>
+
+    <section class="journal-section section-pad page-shell" id="journal">
+      <div class="section-kicker reveal"><span>05 / THOUGHTS & NOTES</span><span class="kicker-rule"></span><span>WORKING NOTES</span></div>
+      <div class="section-heading reveal"><h2>Things I'm<br><em>thinking about.</em></h2><p>Little reminders from the process. Replace these sample notes with your own writing whenever you're ready.</p></div>
+      <div class="journal-list">
+        <article class="journal-entry reveal"><span class="journal-num">01</span><div><small>MINDSET / NOTE TO SELF</small><h3>Progress doesn't always look impressive.</h3><p>Some days, showing up is the entire achievement. That's still progress.</p></div><span class="journal-arrow">↗</span></article>
+        <article class="journal-entry reveal"><span class="journal-num">02</span><div><small>TECHNOLOGY / LEARNING LOG</small><h3>Make your tools feel like yours.</h3><p>Customizing a workspace is more than aesthetics — it's curiosity made visible.</p></div><span class="journal-arrow">↗</span></article>
+        <article class="journal-entry reveal"><span class="journal-num">03</span><div><small>CREATIVITY / OPEN TAB</small><h3>Build first. Refine as you go.</h3><p>Ideas become clearer when you give them somewhere to exist.</p></div><span class="journal-arrow">↗</span></article>
+      </div>
+    </section>
+
+    <section class="thought-section">
+      <div class="thought-grid page-shell reveal"><span class="section-kicker">A THOUGHT TO KEEP</span><div class="thought-content"><span class="thought-mark">“</span><p id="thoughtText">Become someone your future self can rely on.</p><button id="newThought">ANOTHER THOUGHT <b>↻</b></button></div><span class="thought-side">PERSONAL REMINDERS<br>NOT UNIVERSAL RULES</span></div>
+    </section>
+
+    <section class="contact-section section-pad page-shell" id="contact">
+      <div class="section-kicker reveal"><span>06 / OPEN CHANNEL</span><span class="kicker-rule"></span><span>GOOD CONVERSATIONS WELCOME</span></div>
+      <div class="contact-main reveal"><p class="contact-overline">HAVE AN IDEA, A QUESTION, OR JUST WANT TO SAY HI?</p><h2>Let's make<br><em>something</em><br>interesting<span>.</span></h2><a class="contact-cta magnetic-button" id="emailButton" href="mailto:hello@example.com"><span>GET IN TOUCH</span><b>↗</b></a></div>
+      <div class="contact-bottom reveal"><p>I'm always up for interesting conversations, creative ideas, and learning something new.</p><div class="social-list"><a id="youtubeLink" href="#" target="_blank" rel="noreferrer">YOUTUBE <span>↗</span></a><a id="githubLink" href="#" target="_blank" rel="noreferrer">GITHUB <span>↗</span></a><a id="instagramLink" href="#" target="_blank" rel="noreferrer">INSTAGRAM <span>↗</span></a></div></div>
+    </section>
+  </main>
+
+  <footer class="footer page-shell"><a href="#home" class="brand"><span class="brand-symbol">T</span><span class="brand-name">TANISH<span>®</span></span></a><span class="footer-motto">MADE WITH CURIOSITY<span>✳</span></span><span class="footer-copy">© <b id="year"></b> TANISH / ALWAYS IN PROGRESS</span><a href="#home" class="back-top">BACK TO TOP ↑</a></footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Photo viewer"><button class="lightbox-close" id="lightboxClose" aria-label="Close viewer">×</button><button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">←</button><figure><img id="lightboxImage" src="" alt=""><figcaption id="lightboxCaption"></figcaption></figure><button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">→</button><div class="lightbox-counter" id="lightboxCounter">01 / 07</div></div>
+
+  <button class="terminal-launcher" id="terminalOpen" aria-label="Open terminal"><span>⌘</span> QUICK COMMANDS <kbd>/</kbd></button>
+  <div class="terminal-modal" id="terminalModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Quick commands"><div class="terminal-window"><div class="terminal-top"><div class="terminal-dots"><i></i><i></i><i></i></div><span>tanish@digital-space: ~</span><button id="terminalClose" aria-label="Close terminal">×</button></div><div class="terminal-content"><p class="terminal-muted">Welcome to Tanish's corner of the internet.</p><p>Type <b>help</b> to see what's available.</p><div id="terminalOutput"></div><form id="terminalForm"><label for="terminalInput">tanish@web:~$</label><input id="terminalInput" autocomplete="off" spellcheck="false" aria-label="Enter a command"></form></div></div></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
